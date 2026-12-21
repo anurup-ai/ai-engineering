@@ -1,0 +1,6 @@
+langchain
+langchain-anthropic
+python-dotenv
+pydantic
+scikit-learn
+numpy
