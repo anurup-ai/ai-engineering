@@ -1,0 +1,10 @@
+openai
+google-genai
+anthropic
+ollama
+python-dotenv
+langchain
+langchain-openai
+langchain-google-genai
+langchain-anthropic
+langchain-ollama
